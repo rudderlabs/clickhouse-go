@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This fork is deprecated and scheduled for archival.** It is no longer maintained. Use upstream [`github.com/ClickHouse/clickhouse-go/v2`](https://github.com/ClickHouse/clickhouse-go) instead.
+
 # ClickHouse [![run-tests](https://github.com/ClickHouse/clickhouse-go/actions/workflows/run-tests.yml/badge.svg?branch=v2)](https://github.com/ClickHouse/clickhouse-go/actions/workflows/run-tests.yml) [![Go Reference](https://pkg.go.dev/badge/github.com/rudderlabs/clickhouse-go/v2.svg)](https://pkg.go.dev/github.com/rudderlabs/clickhouse-go/v2)
 
 Golang SQL database client for [ClickHouse](https://clickhouse.com/).
